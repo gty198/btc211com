@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — 211 Department Store</title>
+  <meta name="description" content="Review your 211 Department Store order and continue to secure PayPal checkout.">
+  <meta name="theme-color" content="#f6f2e9">
+  <link rel="icon" href="https://pic.imgdb.cn/item/6637ac040ea9cb1403c66967.webp" type="image/x-icon">
+  <link rel="stylesheet" href="assets/store.css">
+  <script defer src="assets/store.js"></script>
+</head>
+<body>
+  <div class="announcement">Secure PayPal checkout &nbsp;·&nbsp; Shipping calculated by PayPal &nbsp;·&nbsp; 30-day returns</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="211 Department Store home">
+        211
+        <span>Department Store</span>
+      </a>
+      <div class="header-actions">
+        <a class="icon-button" href="/">Continue shopping</a>
+        <a class="bag-button" href="policies.html#shipping">Shipping &amp; returns</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="checkout-page">
+    <div class="container">
+      <h1 class="checkout-title">Checkout</h1>
+      <p class="checkout-subtitle">A final look at your bag before you pay securely with PayPal.</p>
+      <div class="notice" id="checkoutNotice" role="status" aria-live="polite"></div>
+
+      <div class="checkout-empty" id="checkoutEmpty" style="display:none;">
+        <h2>Your bag is empty.</h2>
+        <p>Add a few useful things from the 211 edit, then come back here to check out.</p>
+        <a class="btn btn-primary" href="/#products">Browse the shop</a>
+      </div>
+
+      <div class="checkout-grid" id="checkoutContent">
+        <section class="form-card" aria-labelledby="checkoutHowTitle">
+          <h2 id="checkoutHowTitle">How checkout works</h2>
+          <p>No account is needed. PayPal securely handles payment and shipping details.</p>
+          <div class="info-card" style="padding:0;border:0;background:transparent;">
+            <h3>1. Review your bag</h3>
+            <p>Check the products and quantities in your order summary.</p>
+            <h3>2. Continue with PayPal</h3>
+            <p>You will be redirected to PayPal to choose your payment method and enter a delivery address.</p>
+            <h3>3. We confirm your order</h3>
+            <p>After payment, we will email you a confirmation and dispatch update. If an item is unavailable, we will contact you before shipping.</p>
+          </div>
+          <p style="margin-top:24px;">Questions before ordering? <a href="mailto:btc211com@gmail.com">Email us</a>.</p>
+        </section>
+
+        <section class="order-card" aria-labelledby="orderSummaryTitle">
+          <h2 id="orderSummaryTitle">Order summary</h2>
+          <p>Prices are in USD. Shipping and any applicable taxes are shown in PayPal.</p>
+          <div class="order-items" id="checkoutItems"></div>
+          <div class="order-totals"><span>Subtotal</span><span id="checkoutSubtotal">$0.00</span></div>
+          <div class="order-totals"><span>Shipping</span><span>Calculated by PayPal</span></div>
+          <div class="order-total"><span>Total before shipping</span><span id="checkoutTotal">$0.00</span></div>
+
+          <form id="paypalForm" class="paypal-checkout" action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_blank">
+            <input type="hidden" name="cmd" value="_cart">
+            <input type="hidden" name="upload" value="1">
+            <input type="hidden" name="business" value="gty198@gmail.com">
+            <input type="hidden" name="currency_code" value="USD">
+            <input type="hidden" name="lc" value="US">
+            <input type="hidden" name="no_note" value="1">
+            <input type="hidden" name="no_shipping" value="0">
+            <input type="hidden" name="rm" value="2">
+            <input type="hidden" name="return" value="https://btc211.com/checkout.html?payment=success">
+            <input type="hidden" name="cancel_return" value="https://btc211.com/checkout.html?payment=cancelled">
+            <div id="paypalFields"></div>
+            <button type="submit" id="paypalButton">
+              <span class="paypal-wordmark">Pay<span>Pal</span></span>
+              <span>Checkout</span>
+            </button>
+          </form>
+          <p class="checkout-note">You will complete payment on PayPal. This site does not store card or bank details.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 211 Department Store. All rights reserved.</span>
+        <span><a href="/">Shop</a> &nbsp;·&nbsp; <a href="policies.html#shipping">Shipping</a> &nbsp;·&nbsp; <a href="policies.html#returns">Returns</a> &nbsp;·&nbsp; <a href="mailto:btc211com@gmail.com">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,176 +1,463 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>211Explore</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            margin: 0;
-            padding: 0;
-        }
-        .grid-container {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            grid-gap: 10px;
-            padding: 20px;
-            max-width: 600px;
-            width: 100%;
-        }
-        .grid-item {
-            padding: 20px;
-            border: 1px solid #ccc;
-            text-align: center;
-            background-color: #f9f9f9;
-            transition: background-color 0.3s;
-        }
-        .grid-item:hover {
-            background-color: #e0e0e0;
-        }
-        .grid-item a {
-            text-decoration: none;
-            color: inherit;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-        }
-        .grid-item i {
-            font-size: 24px;
-            margin-bottom: 10px;
-        }
-        .search-container {
-            display: flex;
-            justify-content: center;
-            margin: 20px 0;
-            width: 100%;
-            max-width: 600px;
-        }
-        .search-container input[type="text"] {
-            padding: 10px;
-            flex: 1;
-            border: 1px solid #ccc;
-            border-radius: 4px 0 0 4px;
-            box-sizing: border-box;
-        }
-        .search-container input[type="submit"] {
-            padding: 10px 15px;
-            border: 1px solid #ccc;
-            border-radius: 0 4px 4px 0;
-            background-color: #4CAF50;
-            color: white;
-            cursor: pointer;
-            border-left: none; /* Remove the left border */
-        }
-        .search-container input[type="submit"]:hover {
-            background-color: #45a049;
-        }
-        .services-banner {
-            width: 100%;
-            max-width: 600px;
-            margin: 18px 20px 0;
-            padding: 18px 20px;
-            border-radius: 12px;
-            background: linear-gradient(135deg, #0b1220, #13233f);
-            color: #fff;
-            text-align: center;
-            box-shadow: 0 8px 24px rgba(11, 18, 32, .12);
-        }
-        .services-banner strong {
-            display: block;
-            font-size: 18px;
-            margin-bottom: 4px;
-        }
-        .services-banner span {
-            display: block;
-            color: #c9d4e5;
-            font-size: 13px;
-            margin-bottom: 10px;
-        }
-        .services-banner a {
-            display: inline-block;
-            padding: 9px 16px;
-            border-radius: 8px;
-            background: #1f6feb;
-            color: #fff;
-            text-decoration: none;
-            font-weight: 700;
-            font-size: 14px;
-        }
-        .services-banner a:hover {
-            background: #1558c0;
-        }
-    </style>
-<link rel="icon" href="https://pic.imgdb.cn/item/6637ac040ea9cb1403c66967.webp" type="image/x-icon">
- <!-- Google tag -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2464838427059369"
-     crossorigin="anonymous"></script>    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>211 Department Store — Everyday goods, thoughtfully selected</title>
+  <meta name="description" content="211 Department Store brings together useful, well-made objects for the home, desk, road, and quiet moments in between. Shop securely with PayPal.">
+  <meta name="theme-color" content="#f6f2e9">
+  <link rel="icon" href="https://pic.imgdb.cn/item/6637ac040ea9cb1403c66967.webp" type="image/x-icon">
+  <link rel="stylesheet" href="assets/store.css">
+  <script defer src="assets/store.js"></script>
 </head>
-   
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'AW-1025251965');
-</script>
 <body>
-<h1>211Explore</h1>
-<div class="services-banner">
-    <strong>Software Development Services</strong>
-    <span>Web apps &middot; API integration &middot; automation &middot; data processing</span>
-    <a href="/services.html">View services &amp; pay with PayPal &rarr;</a>
-</div>
-<div class="grid-container">
-<div class="grid-item"><a href="/index.html"><i class="fas fa-home"></i>首页</a></div>
-<div class="grid-item"><a href="https://google.com/" target="_blank"><i class="fa-brands fa-google"></i>Google</a></div>  
-<div class="grid-item"><a href="https://github.com/gty198" target="_blank"><i class="fa-brands fa-github"></i>Github</a></div>
-<div class="grid-item"><a href="https://x.com/gty198" target="_blank"><i class="fa-brands fa-twitter"></i>X</a></div>
-<div class="grid-item"><a href="https://youtube.com/" target="_blank"><i class="fa-brands fa-youtube"></i>Youtube</a></div>
-<div class="grid-item"><a href="https://facebook.com/" target="_blank"><i class="fa-brands fa-facebook"></i>Facebook</a></div>
-<div class="grid-item"><a href="https://instagram.com/" target="_blank"><i class="fa-brands fa-instagram"></i>instagram</a></div>
-<div class="grid-item"><a href="https://www.notion.com/" target="_blank"><i class="fa-solid fa-book"></i>Notion</a></div>
-<div class="grid-item"><a href="https://www.yuque.com/btc211/btc211/pkum7i" target="_blank"><i class="fa-solid fa-feather"></i>语雀</a></div>
-<div class="grid-item"><a href="https://dashboard.4everland.org/?invite=XI8B7X5N" target="_blank"><i class="fa-solid fa-e"></i>4Everland</a></div>
-<div class="grid-item"><a href="https://dash.cloudflare.com/" target="_blank"><i class="fa-brands fa-cloudflare"></i>Cloudflare</a></div>
-<!-- 人工智能 -->
-<div class="grid-item"><a href="https://chatgpt.com/" target="_blank"><i class="fa-solid fa-comments"></i>ChatGPT</a></div>
-<div class="grid-item"><a href="https://claude.ai/" target="_blank"><i class="fa-solid fa-comments"></i>Claude</a></div>
-<div class="grid-item"><a href="https://gemini.google.com/" target="_blank"><i class="fa-solid fa-comments"></i>Gemini</a></div>
-<div class="grid-item"><a href="https://www.bing.com/chat" target="_blank"><i class="fa-solid fa-comments"></i>BingCHAT</a></div>
-    
-<div class="grid-item"><a href="https://fontawesome.com/search" target="_blank"><i class="fa-solid fa-font-awesome"></i>Awesome</a></div>
-<div class="grid-item"><a href="https://mail.google.com/mail/u/0/#inbox" target="_blank"><i class="fa-regular fa-envelope"></i>Gmail</a></div>
-<div class="grid-item"><a href="https://www.yuque.com/dashboard/notes" target="_blank"><i class="fa-regular fa-bookmark"></i>小记</a></div>
-<div class="grid-item"><a href="/icp.html" target="_blank"><i class="fa-solid fa-infinity"></i>ICP</a></div>
-<!-- 新机上网配置 -->
-<div class="grid-item"><a href="https://www.iplaysoft.com/tools/chrome/#google_vignette" target="_blank"><i class="fa-brands fa-chrome"></i>Chrome下载</a></div>
-<div class="grid-item"><a href="https://ghelper.net/" target="_blank"><i class="fa-solid fa-handshake-angle"></i>Ghelper下载</a></div>
-<div class="grid-item"><a href="https://prnt.sc" target="_blank"><i class="fa-solid fa-camera"></i>截图Lightshot</a></div>    
-<div class="grid-item"><a href="https://immersivetranslate.com/" target="_blank"><i class="fa-solid fa-globe"></i>翻译</a></div>
-<div class="grid-item"><a href="https://www.coze.com/home" target="_blank"><i class="fa-solid fa-c"></i>Coze</a></div>
-<!-- 娱乐 -->    
-<div class="grid-item"><a href="https://www.douyin.com/?recommend=1" target="_blank"><i class="fa-brands fa-tiktok"></i>抖音</a></div>
-<div class="grid-item"><a href="https://www.bilibili.com/" target="_blank"><i class="fa-brands fa-bilibili"></i>Bilibili</a></div>
-<!-- 社交媒体 -->  
-<div class="grid-item"><a href="https://www.discord.com/" target="_blank"><i class="fa-brands fa-discord"></i>Discord</a></div> 
-<div class="grid-item"><a href="https://telegram.org/" target="_blank"><i class="fa-brands fa-telegram"></i></i>Telegram</a></div>     
-<!-- 开发环境 --> 
-<div class="grid-item"><a href="https://www.docker.com/get-started/" target="_blank"><i class="fa-brands fa-docker"></i>Docker</a></div>
-    
-<!-- 友情链接 --> 
-<div class="grid-item"><a href="https://ai.btc211.com/" target="_blank"><i class="fa-brands fa-telegram"></i></i>AI导航</a></div>   
-<div class="grid-item"><a href="https://btc211.top" target="_blank"><i class="fa-brands fa-telegram"></i></i>博客</a></div>   
-<div class="grid-item"><a href="https://img.btc211.top" target="_blank"><i class="fa-brands fa-telegram"></i></i>图床</a></div>   
-<div class="grid-item"><a href="https://btc211.com"><i class="fa-brands fa-telegram"></i></i>211explorer</a></div>       
-</div>
+  <div class="announcement">Free shipping on orders over $75 &nbsp;·&nbsp; 30-day returns &nbsp;·&nbsp; Secure PayPal checkout</div>
 
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="211 Department Store home">
+        211
+        <span>Department Store</span>
+      </a>
 
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#products">Shop all</a>
+        <a href="#products" data-nav-filter="home">Home &amp; living</a>
+        <a href="#products" data-nav-filter="tech">Tech &amp; audio</a>
+        <a href="#products" data-nav-filter="travel">Travel</a>
+        <a href="#products" data-nav-filter="gifts">Gifts</a>
+      </nav>
 
+      <div class="header-actions">
+        <button class="icon-button" id="searchToggle" type="button" aria-expanded="false" aria-controls="searchPanel">
+          Search
+        </button>
+        <button class="bag-button" id="cartOpen" type="button" aria-controls="cartDrawer" aria-expanded="false">
+          Bag <span class="bag-count" id="cartCount">0</span>
+        </button>
+      </div>
     </div>
+
+    <div class="search-panel" id="searchPanel">
+      <div class="container search-inner">
+        <label class="visually-hidden" for="searchInput">Search products</label>
+        <input id="searchInput" type="search" placeholder="Search for a product, material, or category…" autocomplete="off">
+        <button id="searchSubmit" type="button">Search</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">The new everyday edit</span>
+          <h1>Good things for everyday living.</h1>
+          <p>
+            Thoughtfully selected home, tech, travel, and wellness essentials—useful pieces
+            with warm materials, practical details, and a little more character.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#products">Shop new arrivals</a>
+            <a class="btn btn-secondary" href="#about">Our story</a>
+          </div>
+          <div class="hero-note">
+            <span>Secure PayPal checkout</span>
+            <span>Worldwide delivery</span>
+            <span>30-day returns</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Featured collections">
+          <a class="visual-tile large tile-clay" href="#products" data-jump-filter="home">
+            <span class="tile-label">The home edit</span>
+            <strong>Small rituals, better days.</strong>
+            <svg class="visual-art" viewBox="0 0 120 120" aria-hidden="true">
+              <use href="assets/product-sprite.svg#art-mug"></use>
+            </svg>
+          </a>
+          <a class="visual-tile tile-olive" href="#products" data-jump-filter="home">
+            <span class="tile-label">Soft layers</span>
+            <strong>Made for slower evenings.</strong>
+            <svg class="visual-art" viewBox="0 0 120 120" aria-hidden="true">
+              <use href="assets/product-sprite.svg#art-blanket"></use>
+            </svg>
+          </a>
+          <a class="visual-tile tile-sand" href="#products" data-jump-filter="travel">
+            <span class="tile-label">Travel light</span>
+            <strong>Weekend ready.</strong>
+            <svg class="visual-art" viewBox="0 0 120 120" aria-hidden="true">
+              <use href="assets/product-sprite.svg#art-bag"></use>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="category-strip" aria-label="Shop by category">
+      <div class="container category-grid">
+        <a class="category-card" href="#products" data-jump-filter="home">
+          <span class="category-icon"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-lamp"></use></svg></span>
+          <span><strong>Home &amp; living</strong><small>Objects for everyday rooms</small></span>
+        </a>
+        <a class="category-card" href="#products" data-jump-filter="tech">
+          <span class="category-icon"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-headphones"></use></svg></span>
+          <span><strong>Tech &amp; audio</strong><small>Useful, quiet technology</small></span>
+        </a>
+        <a class="category-card" href="#products" data-jump-filter="travel">
+          <span class="category-icon"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-bag"></use></svg></span>
+          <span><strong>Travel</strong><small>Made to move with you</small></span>
+        </a>
+        <a class="category-card" href="#products" data-jump-filter="wellness">
+          <span class="category-icon"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-towel"></use></svg></span>
+          <span><strong>Wellness</strong><small>Soft, warm, restorative</small></span>
+        </a>
+        <a class="category-card" href="#products" data-jump-filter="stationery">
+          <span class="category-icon"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-notebook"></use></svg></span>
+          <span><strong>Stationery &amp; gifts</strong><small>Small things worth keeping</small></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">The 211 edit</span>
+            <h2>Useful things, chosen with care.</h2>
+          </div>
+          <p>Twelve pieces for the home, desk, road, and quiet moments in between. Every order is checked before it leaves us.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter products">
+          <button class="filter-btn active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="home">Home</button>
+          <button class="filter-btn" type="button" data-filter="tech">Tech</button>
+          <button class="filter-btn" type="button" data-filter="travel">Travel</button>
+          <button class="filter-btn" type="button" data-filter="wellness">Wellness</button>
+          <button class="filter-btn" type="button" data-filter="stationery">Stationery</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <article class="product-card" data-category="home" data-search="terra pour over set stoneware coffee carafe cups home">
+            <div class="product-media media-clay">
+              <span class="product-badge">New</span>
+              <svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-mug"></use></svg>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Home &amp; living</div>
+              <h3 class="product-name">Terra Pour-Over Set</h3>
+              <p class="product-desc">Stoneware dripper, carafe, and two cups for a slower morning.</p>
+              <div class="product-foot">
+                <span class="product-price">$48</span>
+                <button class="add-btn" type="button" data-id="terra-pour-over" data-name="Terra Pour-Over Set" data-price="48" data-category="Home &amp; living" data-art="art-mug">Add to bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="home" data-search="cloud linen throw blanket oat home textile">
+            <div class="product-media media-sage">
+              <span class="product-badge">Bestseller</span>
+              <svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-blanket"></use></svg>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Home &amp; living</div>
+              <h3 class="product-name">Cloud Linen Throw</h3>
+              <p class="product-desc">Washed linen in a soft oat tone, finished with a hand-knotted edge.</p>
+              <div class="product-foot">
+                <span class="product-price">$72</span>
+                <button class="add-btn" type="button" data-id="cloud-linen-throw" data-name="Cloud Linen Throw" data-price="72" data-category="Home &amp; living" data-art="art-blanket">Add to bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="tech" data-search="studio wireless headphones audio tech">
+            <div class="product-media media-blue">
+              <span class="product-badge">Staff pick</span>
+              <svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-headphones"></use></svg>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Tech &amp; audio</div>
+              <h3 class="product-name">Studio Wireless Headphones</h3>
+              <p class="product-desc">Soft-touch cups, clear calls, and up to 40 hours of listening time.</p>
+              <div class="product-foot">
+                <span class="product-price">$89</span>
+                <button class="add-btn" type="button" data-id="studio-headphones" data-name="Studio Wireless Headphones" data-price="89" data-category="Tech &amp; audio" data-art="art-headphones">Add to bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="travel" data-search="weekender canvas bag travel carryall">
+            <div class="product-media media-sand">
+              <span class="product-badge">New</span>
+              <svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-bag"></use></svg>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Travel</div>
+              <h3 class="product-name">Weekender Canvas Bag</h3>
+              <p class="product-desc">Waxed canvas carryall with reinforced leather handles and inner pockets.</p>
+              <div class="product-foot">
+                <span class="product-price">$64</span>
+                <button class="add-btn" type="button" data-id="weekender-bag" data-name="Weekender Canvas Bag" data-price="64" data-category="Travel" data-art="art-bag">Add to bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="home" data-search="amber candle cedar smoke home fragrance">
+            <div class="product-media media-ochre">
+              <span class="product-badge">Small batch</span>
+              <svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-candle"></use></svg>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Home &amp; living</div>
+              <h3 class="product-name">Amber No. 04 Candle</h3>
+              <p class="product-desc">Cedar, amber, and a little smoke in a reusable amber glass vessel.</p>
+              <div class="product-foot">
+                <span class="product-price">$28</span>
+                <button class="add-btn" type="button" data-id="amber-candle" data-name="Amber No. 04 Candle" data-price="28" data-category="Home &amp; living" data-art="art-candle">Add to bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="travel" data-search="trail insulated bottle water travel">
+            <div class="product-media media-coral">
+              <span class="product-badge">Everyday</span>
+              <svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-bottle"></use></svg>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Travel</div>
+              <h3 class="product-name">Trail Insulated Bottle</h3>
+              <p class="product-desc">Keeps drinks cold for 24 hours, hot for 12, and fits a standard cup holder.</p>
+              <div class="product-foot">
+                <span class="product-price">$32</span>
+                <button class="add-btn" type="button" data-id="trail-bottle" data-name="Trail Insulated Bottle" data-price="32" data-category="Travel" data-art="art-bottle">Add to bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="home" data-search="arc desk lamp light home office">
+            <div class="product-media media-lilac">
+              <span class="product-badge">Desk edit</span>
+              <svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-lamp"></use></svg>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Home &amp; living</div>
+              <h3 class="product-name">Arc Desk Lamp</h3>
+              <p class="product-desc">Warm, dimmable light with a slim profile and a weighted base.</p>
+              <div class="product-foot">
+                <span class="product-price">$56</span>
+                <button class="add-btn" type="button" data-id="arc-desk-lamp" data-name="Arc Desk Lamp" data-price="56" data-category="Home &amp; living" data-art="art-lamp">Add to bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="stationery" data-search="field notes journal notebook recycled paper stationery">
+            <div class="product-media media-sand">
+              <span class="product-badge">Refillable</span>
+              <svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-notebook"></use></svg>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Stationery &amp; gifts</div>
+              <h3 class="product-name">Field Notes Journal</h3>
+              <p class="product-desc">Recycled paper, lay-flat binding, and a ribbon marker for daily notes.</p>
+              <div class="product-foot">
+                <span class="product-price">$24</span>
+                <button class="add-btn" type="button" data-id="field-notes" data-name="Field Notes Journal" data-price="24" data-category="Stationery &amp; gifts" data-art="art-notebook">Add to bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="home" data-search="mini ceramic planter plant pot home garden">
+            <div class="product-media media-sage">
+              <span class="product-badge">Hand finished</span>
+              <svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-planter"></use></svg>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Home &amp; living</div>
+              <h3 class="product-name">Mini Ceramic Planter</h3>
+              <p class="product-desc">Hand-finished stoneware with a drainage hole and matching saucer.</p>
+              <div class="product-foot">
+                <span class="product-price">$38</span>
+                <button class="add-btn" type="button" data-id="ceramic-planter" data-name="Mini Ceramic Planter" data-price="38" data-category="Home &amp; living" data-art="art-planter">Add to bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="wellness" data-search="soft rib bath set towels cotton wellness">
+            <div class="product-media media-rose">
+              <span class="product-badge">Soft touch</span>
+              <svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-towel"></use></svg>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Wellness</div>
+              <h3 class="product-name">Soft Rib Bath Set</h3>
+              <p class="product-desc">Two absorbent cotton towels and a wash mitt in a warm clay tone.</p>
+              <div class="product-foot">
+                <span class="product-price">$45</span>
+                <button class="add-btn" type="button" data-id="soft-rib-bath" data-name="Soft Rib Bath Set" data-price="45" data-category="Wellness" data-art="art-towel">Add to bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="tech" data-search="pocket sound speaker bluetooth tech audio">
+            <div class="product-media media-blue">
+              <span class="product-badge">New</span>
+              <svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-speaker"></use></svg>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Tech &amp; audio</div>
+              <h3 class="product-name">Pocket Sound Speaker</h3>
+              <p class="product-desc">Small, warm, and room-filling, with a simple one-button control.</p>
+              <div class="product-foot">
+                <span class="product-price">$59</span>
+                <button class="add-btn" type="button" data-id="pocket-speaker" data-name="Pocket Sound Speaker" data-price="59" data-category="Tech &amp; audio" data-art="art-speaker">Add to bag</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="travel" data-search="merino travel scarf wool travel gift">
+            <div class="product-media media-clay">
+              <span class="product-badge">Gift ready</span>
+              <svg viewBox="0 0 120 120" aria-hidden="true"><use href="assets/product-sprite.svg#art-scarf"></use></svg>
+            </div>
+            <div class="product-body">
+              <div class="product-cat">Travel</div>
+              <h3 class="product-name">Merino Travel Scarf</h3>
+              <p class="product-desc">Lightweight merino in a soft check, folded into a reusable travel pouch.</p>
+              <div class="product-foot">
+                <span class="product-price">$42</span>
+                <button class="add-btn" type="button" data-id="merino-scarf" data-name="Merino Travel Scarf" data-price="42" data-category="Travel" data-art="art-scarf">Add to bag</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="no-results" id="noResults">No pieces match that search. Try another word or browse all.</div>
+      </div>
+    </section>
+
+    <section class="editorial" aria-label="Store stories">
+      <div class="container editorial-grid">
+        <div class="editorial-main">
+          <span class="kicker">The desk edit</span>
+          <h2>Make room for better focus.</h2>
+          <p>A calmer desk starts with a few useful things: warm light, a place for notes, and less noise.</p>
+          <a class="btn" href="#products" data-jump-filter="home">Shop desk pieces</a>
+        </div>
+        <div class="editorial-side">
+          <span class="kicker">For the road</span>
+          <h2>Pack once. Go farther.</h2>
+          <p>Soft layers, a sturdy carryall, and a bottle that keeps up.</p>
+          <a class="btn" href="#products" data-jump-filter="travel">Shop travel</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Store benefits">
+      <div class="container benefit-grid">
+        <div class="benefit">
+          <span class="benefit-icon">↗</span>
+          <span><strong>Free shipping over $75</strong><span>Tracked delivery on every order.</span></span>
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon">↺</span>
+          <span><strong>30-day returns</strong><span>Simple, no-drama returns.</span></span>
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon">✓</span>
+          <span><strong>Secure PayPal checkout</strong><span>Pay with your preferred method.</span></span>
+        </div>
+        <div class="benefit">
+          <span class="benefit-icon">◎</span>
+          <span><strong>Worldwide delivery</strong><span>Carefully packed and tracked.</span></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <div>
+          <span class="eyebrow">About 211</span>
+          <h2>A department store for the considered everyday.</h2>
+          <p>
+            211 Department Store brings together useful, well-made objects for the home, desk,
+            road, and quiet moments in between. We look for warm materials, practical details,
+            and pieces that earn their place.
+          </p>
+          <p>
+            Every item is packed by hand and checked before it leaves us. Questions are answered
+            by a real person, usually within one business day.
+          </p>
+        </div>
+        <div class="about-quote">
+          <blockquote>“Fewer, better things—chosen with care.”</blockquote>
+          <cite>The 211 edit</cite>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-panel">
+        <div>
+          <span class="eyebrow" style="color: #e8b4a7;">Need a hand?</span>
+          <h2>Questions about an order?</h2>
+          <p>Email us with the product name and your order details. We usually reply within one business day.</p>
+        </div>
+        <a class="btn" href="mailto:btc211com@gmail.com">btc211com@gmail.com</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">211 <span>Department Store</span></a>
+          <p>Useful objects and small upgrades for everyday living. Packed with care and shipped worldwide.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Shop</h3>
+          <a href="#products" data-jump-filter="home">Home &amp; living</a>
+          <a href="#products" data-jump-filter="tech">Tech &amp; audio</a>
+          <a href="#products" data-jump-filter="travel">Travel</a>
+          <a href="#products" data-jump-filter="wellness">Wellness</a>
+        </div>
+        <div class="footer-col">
+          <h3>Help</h3>
+          <a href="policies.html#shipping">Shipping</a>
+          <a href="policies.html#returns">Returns</a>
+          <a href="policies.html#privacy">Privacy</a>
+          <a href="policies.html#terms">Terms</a>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <a href="mailto:btc211com@gmail.com">Email us</a>
+          <a href="#about">Our story</a>
+          <a href="#products">Shop all</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 211 Department Store. All rights reserved.</span>
+        <span class="payment-note">Secure checkout with <span class="paypal-mark">Pay<span>Pal</span></span></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+    <div class="cart-head">
+      <h2>Your bag</h2>
+      <button class="cart-close" id="cartClose" type="button" aria-label="Close bag">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-foot">
+      <div class="cart-subtotal"><span>Subtotal</span><span id="cartSubtotal">$0</span></div>
+      <div class="cart-shipping-note">Shipping is calculated at checkout. PayPal is the secure payment method.</div>
+      <button class="checkout-btn" id="checkoutBtn" type="button" disabled>Continue to checkout</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript><p style="padding:20px;text-align:center;">Please enable JavaScript to use the shopping bag and checkout.</p></noscript>
 </body>
 </html>
