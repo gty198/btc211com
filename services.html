@@ -1,13 +1,323 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="refresh" content="0; url=/">
-  <title>Shop — 211 Department Store</title>
-  <link rel="canonical" href="https://btc211.com/">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Software Development Services | 211Explore</title>
+    <meta name="description" content="Custom software development, web applications, API integration, automation, and data processing. Pay project deposits securely with PayPal.">
+    <link rel="icon" href="https://pic.imgdb.cn/item/6637ac040ea9cb1403c66967.webp" type="image/x-icon">
+    <style>
+        :root {
+            --navy: #0b1220;
+            --navy-2: #13233f;
+            --blue: #1f6feb;
+            --blue-dark: #1558c0;
+            --gold: #f0b429;
+            --muted: #5b667a;
+            --line: #e3e8ef;
+            --bg: #f6f8fb;
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--navy);
+            background: var(--bg);
+            line-height: 1.6;
+        }
+        a { color: var(--blue); }
+        .container { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+        header {
+            background: rgba(11, 18, 32, .96);
+            color: #fff;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            backdrop-filter: blur(8px);
+        }
+        .nav { display: flex; align-items: center; justify-content: space-between; padding: 18px 0; }
+        .brand { font-weight: 800; letter-spacing: .5px; font-size: 20px; color: #fff; text-decoration: none; }
+        .brand span { color: var(--gold); }
+        .nav-links { display: flex; gap: 22px; }
+        .nav-links a { color: #c9d4e5; text-decoration: none; font-size: 14px; }
+        .nav-links a:hover { color: #fff; }
+        .hero {
+            background:
+                radial-gradient(circle at 80% 20%, rgba(31, 111, 235, .35), transparent 35%),
+                linear-gradient(135deg, var(--navy) 0%, var(--navy-2) 100%);
+            color: #fff;
+            padding: 84px 0 72px;
+        }
+        .eyebrow {
+            display: inline-block;
+            font-size: 12px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--gold);
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+        .hero h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.1; margin: 0 0 20px; max-width: 760px; }
+        .hero p { font-size: 18px; color: #c9d4e5; max-width: 680px; margin: 0 0 30px; }
+        .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+        .btn {
+            display: inline-block;
+            padding: 13px 22px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+        }
+        .btn-primary { background: var(--blue); color: #fff; }
+        .btn-primary:hover { background: var(--blue-dark); }
+        .btn-ghost { border: 1px solid rgba(255, 255, 255, .3); color: #fff; }
+        section { padding: 72px 0; }
+        .section-head { max-width: 720px; margin-bottom: 36px; }
+        .section-head h2 { font-size: clamp(26px, 4vw, 38px); margin: 0 0 12px; }
+        .section-head p { color: var(--muted); margin: 0; }
+        .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+        .card {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 16px;
+            padding: 26px;
+            box-shadow: 0 8px 30px rgba(11, 18, 32, .04);
+        }
+        .card h3 { margin: 0 0 8px; font-size: 19px; }
+        .card p { margin: 0; color: var(--muted); }
+        .icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            display: grid;
+            place-items: center;
+            background: #eaf2ff;
+            color: var(--blue);
+            font-weight: 800;
+            margin-bottom: 16px;
+        }
+        .payment {
+            background: #fff;
+            border: 1px solid var(--line);
+            border-radius: 20px;
+            padding: 32px;
+            display: grid;
+            grid-template-columns: 1.15fr .85fr;
+            gap: 32px;
+            align-items: center;
+            box-shadow: 0 12px 40px rgba(11, 18, 32, .06);
+        }
+        .price { font-size: 42px; font-weight: 800; margin: 8px 0 4px; }
+        .price small { font-size: 16px; font-weight: 600; color: var(--muted); }
+        .payment ul { margin: 16px 0 0; padding-left: 20px; color: var(--muted); }
+        .payment li { margin: 6px 0; }
+        .paypal-box {
+            background: #f7f9fc;
+            border: 1px dashed #c8d3e3;
+            border-radius: 16px;
+            padding: 26px;
+            text-align: center;
+        }
+        .paypal-box .note { font-size: 13px; color: var(--muted); margin-top: 12px; }
+        .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+        .step { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+        .step b { display: block; color: var(--blue); font-size: 13px; letter-spacing: 1px; margin-bottom: 8px; }
+        .step p { margin: 0; color: var(--muted); }
+        .notice {
+            display: none;
+            padding: 14px 18px;
+            border-radius: 10px;
+            margin: 20px 0 0;
+            font-weight: 600;
+        }
+        .notice.success { display: block; background: #e8f7ee; color: #176b3a; border: 1px solid #b9e6c9; }
+        .notice.cancelled { display: block; background: #fff4e5; color: #8a4b00; border: 1px solid #f3d19b; }
+        .contact {
+            background: linear-gradient(135deg, var(--navy), var(--navy-2));
+            color: #fff;
+            border-radius: 20px;
+            padding: 38px;
+            display: flex;
+            justify-content: space-between;
+            gap: 24px;
+            align-items: center;
+        }
+        .contact p { color: #c9d4e5; margin: 6px 0 0; }
+        .contact a { color: #fff; }
+        footer { padding: 28px 0 40px; color: var(--muted); font-size: 13px; }
+        footer .container { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+        @media (max-width: 800px) {
+            .grid, .payment, .steps { grid-template-columns: 1fr; }
+            .nav-links { display: none; }
+            .hero { padding: 64px 0 56px; }
+            .contact { flex-direction: column; align-items: flex-start; }
+        }
+    </style>
 </head>
 <body>
-  <p>This page has moved to the <a href="/">211 Department Store</a>.</p>
+<header>
+    <div class="container nav">
+        <a class="brand" href="/index.html">211<span>Explore</span></a>
+        <nav class="nav-links" aria-label="Main navigation">
+            <a href="/index.html">Home</a>
+            <a href="#services">Services</a>
+            <a href="#payment">Pay with PayPal</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container">
+            <span class="eyebrow">Software Development Services</span>
+            <h1>Custom software, built for real business needs.</h1>
+            <p>
+                I build web applications, API integrations, automation tools, and data processing
+                workflows for clients worldwide. Clear scope, direct communication, and secure
+                PayPal payments.
+            </p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#payment">Pay a project deposit</a>
+                <a class="btn btn-ghost" href="#contact">Request a quote</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <div class="section-head">
+                <h2>What I can build for you</h2>
+                <p>Focused engineering work for small teams, founders, and independent businesses.</p>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <div class="icon">01</div>
+                    <h3>Web application development</h3>
+                    <p>Responsive websites, dashboards, internal tools, and full-stack web apps built with modern, maintainable code.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">02</div>
+                    <h3>API integration &amp; automation</h3>
+                    <p>Connect third-party services, automate repetitive workflows, and build reliable integrations with clear error handling.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">03</div>
+                    <h3>Data processing &amp; reporting</h3>
+                    <p>Scripts, data pipelines, exports, and lightweight dashboards that turn raw data into usable business information.</p>
+                </article>
+                <article class="card">
+                    <div class="icon">04</div>
+                    <h3>Web3 &amp; crypto tooling</h3>
+                    <p>Blockchain data tools, wallet-aware interfaces, and automation for teams working in the Web3 ecosystem.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="payment">
+        <div class="container">
+            <div class="payment">
+                <div>
+                    <span class="eyebrow" style="color: var(--blue);">Secure online payment</span>
+                    <h2 style="margin: 0;">Project deposit</h2>
+                    <div class="price">US$100.00 <small>USD</small></div>
+                    <p style="color: var(--muted); margin: 0;">
+                        Reserve development time with a US$100 project deposit. The deposit is
+                        credited toward your final project quote.
+                    </p>
+                    <ul>
+                        <li>Contact me before paying so we can confirm scope, timeline, and availability.</li>
+                        <li>You will receive a PayPal receipt immediately after payment.</li>
+                        <li>I will confirm the next steps by email within one business day.</li>
+                    </ul>
+                    <div id="paymentNotice" class="notice" role="status" aria-live="polite"></div>
+                </div>
+                <div class="paypal-box">
+                    <div style="font-weight: 700; margin-bottom: 8px;">Pay securely with PayPal</div>
+                    <div style="font-size: 13px; color: var(--muted); margin-bottom: 16px;">
+                        Available payment methods are shown at checkout.
+                    </div>
+                    <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top" style="margin: 0;">
+                        <input type="hidden" name="cmd" value="_s-xclick">
+                        <input type="hidden" name="hosted_button_id" value="H3XVFRE78SULQ">
+                        <input type="hidden" name="currency_code" value="USD">
+                        <input type="image"
+                               src="https://www.paypalobjects.com/en_US/i/btn/btn_buynowCC_LG.gif"
+                               border="0"
+                               name="submit"
+                               title="Pay securely with PayPal"
+                               alt="Buy Now with PayPal">
+                    </form>
+                    <div class="note">
+                        Payments are processed by PayPal. Your payment details are handled by PayPal
+                        and are not stored on this website.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+            <div class="section-head">
+                <h2>How it works</h2>
+                <p>A simple process from first message to delivered work.</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <b>STEP 1</b>
+                    <h3 style="margin: 0 0 8px;">Tell me what you need</h3>
+                    <p>Send a short description of your project, goals, and deadline by email.</p>
+                </div>
+                <div class="step">
+                    <b>STEP 2</b>
+                    <h3 style="margin: 0 0 8px;">Confirm scope and quote</h3>
+                    <p>We agree on the deliverables, timeline, and total price before work begins.</p>
+                </div>
+                <div class="step">
+                    <b>STEP 3</b>
+                    <h3 style="margin: 0 0 8px;">Pay the deposit and start</h3>
+                    <p>Pay the US$100 deposit through PayPal. The deposit is credited toward the final quote.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <div class="contact">
+                <div>
+                    <h2 style="margin: 0;">Have a project in mind?</h2>
+                    <p>Email me with a brief description and I will reply with the next steps.</p>
+                </div>
+                <div>
+                    <a class="btn btn-primary" href="mailto:btc211com@gmail.com">btc211com@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <span>&copy; 2026 211Explore. All rights reserved.</span>
+        <span><a href="/index.html">Home</a> &middot; <a href="#payment">Pay with PayPal</a></span>
+    </div>
+</footer>
+
+<script>
+    (function () {
+        var notice = document.getElementById('paymentNotice');
+        var status = new URLSearchParams(window.location.search).get('payment');
+        if (status === 'success') {
+            notice.className = 'notice success';
+            notice.textContent = 'Payment received. Thank you! I will confirm the next steps by email within one business day.';
+        } else if (status === 'cancelled') {
+            notice.className = 'notice cancelled';
+            notice.textContent = 'Payment was cancelled. No charge was made. You can return to this page when you are ready.';
+        }
+    })();
+</script>
 </body>
 </html>
